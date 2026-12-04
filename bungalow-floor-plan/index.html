@@ -18,7 +18,7 @@
 --bg:light-dark(#ffffff,#11151b);--ink:light-dark(#14171c,#e9ecf1);--mute:light-dark(#555d68,#a3acb8);
 --line:light-dark(#d5dae1,#2c333d);--wall:light-dark(#14171c,#e9ecf1);--blue:light-dark(#1d4ed8,#7aa2ff);
 --pub:light-dark(#f6ecd9,#3a3226);--prv:light-dark(#e2ebf8,#22324a);--wet:light-dark(#d9f0ee,#1d3b3a);
---grn:light-dark(#e3efd9,#1f3122);--pav:light-dark(#eceef1,#262b33);--fur:light-dark(#7b8490,#8a94a2);
+--grn:light-dark(#e3efd9,#1f3122);--gar:light-dark(#dfe2e7,#2e343d);--pav:light-dark(#eceef1,#262b33);--fur:light-dark(#7b8490,#8a94a2);
 --panel:light-dark(#f5f7fa,#171c23)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -67,8 +67,8 @@ tr.tot td{font-weight:600;border-bottom:1.5px solid var(--ink)}
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <h1>Two-bedroom bungalow on a 120 m² lot</h1>
-  <p class="lede">A 7 × 8 m house on a 10 × 12 m lot: 56 m² inside, open living, dining and kitchen, a private hall to both bedrooms and the bath, plus a carport and laundry yard on the side.</p>
+  <h1>Two-bedroom bungalow with garage on a 120 m² lot</h1>
+  <p class="lede">A typical Filipino bungalow on a 10 × 12 m lot: porch, sala, dining and kitchen in one open line, two bedrooms with a common T&amp;B, an enclosed one-car garage, and a dirty kitchen and laundry area at the back.</p>
 </div></header>
 
 <main class="band" style="padding-top:12px"><div class="wrap grid">
@@ -96,6 +96,7 @@ tr.tot td{font-weight:600;border-bottom:1.5px solid var(--ink)}
       <span><i class="sw" style="background:var(--prv)"></i>Bedrooms</span>
       <span><i class="sw" style="background:var(--wet)"></i>Bath and laundry</span>
       <span><i class="sw" style="background:var(--grn)"></i>Garden</span>
+      <span><i class="sw" style="background:var(--gar)"></i>Garage</span>
       <span><i class="sw" style="background:var(--pav)"></i>Paved</span>
     </div>
   </aside>
@@ -107,32 +108,32 @@ tr.tot td{font-weight:600;border-bottom:1.5px solid var(--ink)}
     <div>
       <h3>Layout logic</h3>
       <ul>
-        <li>Public rooms run in one open line on the right, from the front door to the kitchen, so the house feels larger than 56 m².</li>
-        <li>Both bedrooms and the bath share a small private hall, so guests in the living room never look into a bedroom.</li>
-        <li>The kitchen door opens straight onto the laundry yard, keeping wet work and LPG out of the living area.</li>
-        <li>The left wall sits on the property line as a firewall, which frees a full 3 m strip on the right for the car.</li>
+        <li>The sala, dining and kitchen run in one open line from the porch to the back, so the house feels larger than 56 m².</li>
+        <li>Both bedrooms and the common T&amp;B share a small private hall, so visitors in the sala never look into a bedroom.</li>
+        <li>The enclosed garage has a roll-up door to the street, a side door into the dining area and a back door to the dirty kitchen.</li><li>Heavy cooking, frying and grilling happen in the dirty kitchen outside, so smoke and LPG stay out of the house. The laundry area and sampayan (clothesline) are beside it.</li>
+        <li>Firewalls sit on both side lot lines: the left wall of the house and the right wall of the garage. This is common in Philippine subdivisions and lets a 10 m lot fit both a house and a garage.</li>
       </ul>
     </div>
     <div>
       <h3>Comfort</h3>
       <ul>
-        <li>Every bedroom, the living room, dining and kitchen has an outside window. The living room has windows on two sides for cross-breeze, and the kitchen has a rear window plus a side door to let cooking heat out.</li>
-        <li>The bath has no outside wall: give it an exhaust fan and a skylight or roof vent.</li>
+        <li>Both bedrooms, the sala and the kitchen have outside windows. The dining area has none because the garage is beside it, so it borrows light and air from the sala and kitchen. Wide sliding or jalousie windows at the front and back help the breeze pass through.</li>
+        <li>The T&amp;B has no outside wall: give it an exhaust fan and a skylight or roof vent.</li>
         <li>A ceiling height of 2.7 to 3.0 m and a roof overhang of at least 0.6 m keep a single-storey house noticeably cooler.</li>
-        <li>Leave the rear yard and front garden unpaved where you can, for drainage and a septic tank or catch basin.</li>
+        <li>The septic tank is shown under the rear yard, where it can be reached for desludging. Leave the yards unpaved where you can, for drainage.</li>
       </ul>
     </div>
     <div>
       <h3>Before you build</h3>
       <ul>
-        <li>The setbacks used here (2 m front, 2 m rear, 0 m left, 3 m right) are assumptions. Confirm the required setbacks, firewall rules and lot coverage with your city or municipal building official.</li>
+        <li>The setbacks used here (2 m front, 2 m rear, firewalls at both sides) and the 60% lot coverage are assumptions. Confirm them with your city or municipal building official, and with your subdivision's rules if you are in one.</li>
         <li>A firewall on the boundary can have no windows or doors.</li>
         <li>For a building permit, the final plans must be prepared and signed by a licensed architect and engineers.</li>
         <li>If your lot is not 10 × 12 m (for example 8 × 15 m), the room order stays the same but the plan has to be redrawn to fit.</li>
       </ul>
     </div>
   </div>
-  <p class="small">Lot shape, setbacks and furniture sizes are assumed for illustration.</p>
+  <p class="small">Lot shape, setbacks and furniture sizes are assumed for illustration. Your local rules may differ.</p>
 </div></section>
 
 <script>
@@ -140,33 +141,35 @@ tr.tot td{font-weight:600;border-bottom:1.5px solid var(--ink)}
 const LOT={w:10,d:12}, HY=2; // house front wall sits 2 m back from the street
 // rooms in house coordinates: X 0..7 from left, Y 0..8 from the front wall
 const rooms=[
-  {n:'Living room',x:3,y:0,w:4,h:3.6,z:'pub',lx:5.3,ly:3.2},
+  {n:'Sala (living)',sh:'Sala',x:3,y:0,w:4,h:3.6,z:'pub',lx:5.3,ly:3.2},
   {n:'Dining',x:3,y:3.6,w:4,h:2,z:'pub',lx:6.15,ly:5.35},
   {n:'Kitchen',x:3,y:5.6,w:4,h:2.4,z:'pub',lx:5.1,ly:6.85},
   {n:'Master bedroom',x:0,y:4.6,w:3,h:3.4,z:'prv',lx:1.5,ly:7.7},
   {n:'Bedroom 2',x:0,y:0,w:3,h:2.8,z:'prv',lx:1.3,ly:2.15},
-  {n:'Toilet & bath',sh:'T&B',x:0,y:2.8,w:2,h:1.8,z:'wet',lx:0.95,ly:3.6},
+  {n:'T&amp;B',sh:'T&amp;B',x:0,y:2.8,w:2,h:1.8,z:'wet',lx:0.95,ly:3.6},
   {n:'Hall',x:2,y:2.8,w:1,h:1.8,z:'pub'}
 ];
 // outdoor areas in lot coordinates (y from the street)
 const yards=[
-  {n:'Carport',x:7,y:0,w:3,h:5.5,z:'pav',lx:8.5,ly:5.1},
-  {n:'Laundry & service',x:7,y:5.5,w:3,h:6.5,z:'pav',lx:8.5,ly:11.2},
+  {n:'Garage',x:7,y:2,w:3,h:5.5,z:'gar',lx:8.5,ly:4.8},
+  {n:'Driveway',x:7,y:0,w:3,h:2,z:'pav',lx:8.5,ly:1.15},
+  {n:'Dirty kitchen',x:7,y:7.5,w:3,h:2,z:'wet',lx:8.35,ly:9.25},
+  {n:'Laundry area',sh:'Laundry',x:7,y:9.5,w:3,h:2.5,z:'wet',lx:8.25,ly:11.35},
   {n:'Porch',x:3.6,y:0.9,w:3.4,h:1.1,z:'pav',lx:4.6,ly:1.55},
   {n:'Front garden',x:0,y:0,w:3.6,h:2,z:'grn'},
-  {n:'Rear garden',x:0,y:10,w:7,h:2,z:'grn',lx:3.5,ly:11.1}
+  {n:'Rear yard',x:0,y:10,w:7,h:2,z:'grn',lx:4.95,ly:11.7}
 ];
 const fig=document.getElementById('fig'), svg=document.getElementById('plan');
 let showF=true, showD=true;
 
 const fmt=v=>v.toFixed(2);
 const inArea=rooms.reduce((a,r)=>a+r.w*r.h,0);
-const foot=7*8, lotA=LOT.w*LOT.d;
+const gar=3*5.5, foot=7*8+gar, lotA=LOT.w*LOT.d;
 document.getElementById('stats').innerHTML=[
-  ['Lot area',lotA,'m²'],['Floor area',inArea,'m²'],
+  ['House floor area',inArea,'m²'],['Garage',gar,'m²'],
   ['Lot coverage',Math.round(foot/lotA*100),'%'],['Open space',lotA-foot,'m²']
 ].map(s=>`<div class="stat"><div class="v">${s[1]}<small>${s[2]}</small></div><div class="k">${s[0]}</div></div>`).join('');
-const rows=[...rooms,...yards.filter(y=>y.n!=='Front garden'&&y.n!=='Rear garden')];
+const rows=[...rooms,...yards.filter(y=>y.n!=='Front garden'&&y.n!=='Rear yard')];
 document.getElementById('sched').innerHTML=rows.map(r=>`<tr><td><i class="sw" style="background:var(--${r.z})"></i>${r.n}</td><td class="n">${r.w.toFixed(1)} × ${r.h.toFixed(1)}</td><td class="n">${(r.w*r.h).toFixed(1)}</td></tr>`).join('')
  +`<tr class="tot"><td>Total inside the house</td><td class="n">7.0 × 8.0</td><td class="n">${inArea.toFixed(1)}</td></tr>`;
 
@@ -186,7 +189,7 @@ function draw(){
   yards.forEach(y=>o+=rect(y.x,y.y,y.w,y.h,`var(--${y.z})`));
   rooms.forEach(r=>o+=rect(r.x,r.y+HY,r.w,r.h,`var(--${r.z})`));
   // garden trees and shrubs
-  [[1.2,11,0.75],[5.6,11.1,0.6],[0.9,0.95,0.55],[2.5,1.1,0.4]].forEach(t=>o+=`<circle cx="${X(t[0])}" cy="${Y(t[1])}" r="${t[2]*s}" fill="none" stroke="light-dark(#5f8f4e,#7fb36b)" stroke-width="1.4" stroke-dasharray="3 3"/>`);
+  [[0.9,0.95,0.55],[2.5,1.1,0.4]].forEach(t=>o+=`<circle cx="${X(t[0])}" cy="${Y(t[1])}" r="${t[2]*s}" fill="none" stroke="light-dark(#5f8f4e,#7fb36b)" stroke-width="1.4" stroke-dasharray="3 3"/>`);
   if(showF){
     // bedroom 2
     o+=hrect(0.1,0.6,1.9,1.4)+hrect(0.1,0.6,0.35,1.4)+hrect(0.1,2.2,1.6,0.5);
@@ -200,10 +203,16 @@ function draw(){
     o+=hrect(4.4,4.25,1.4,0.75)+[4.55,5.25].map(c=>hrect(c,3.85,0.4,0.35)+hrect(c,5.05,0.4,0.35)).join('');
     // kitchen: counter, sink, stove, fridge
     o+=hrect(3.1,7.35,3.85,0.6)+hrect(4.65,7.45,0.75,0.42,'rx="4"')+`<circle cx="${hx(6.15)}" cy="${hy(7.65)}" r="${0.12*s}" fill="none" stroke="var(--fur)"/><circle cx="${hx(6.55)}" cy="${hy(7.65)}" r="${0.12*s}" fill="none" stroke="var(--fur)"/>`+hrect(3.1,5.7,0.7,0.7);
-    // car, washer and laundry tub, clothesline
-    o+=rect(7.6,0.4,1.8,4.5,'none',`rx="${0.35*s}" stroke="var(--fur)" stroke-width="1.2" stroke-dasharray="6 4"`);
-    o+=rect(9.25,6.6,0.65,0.65,'none','stroke="var(--fur)" stroke-width="1.2"')+rect(9.25,7.4,0.65,0.6,'none','stroke="var(--fur)" stroke-width="1.2"');
-    [7.6,8.2,8.8].forEach(x=>o+=`<line x1="${X(x)}" y1="${Y(9.2)}" x2="${X(x)}" y2="${Y(10.6)}" stroke="var(--fur)" stroke-dasharray="2 4"/>`);
+    const fr=(x,y,w,h,ex)=>rect(x,y,w,h,'none',`stroke="var(--fur)" stroke-width="1.2" ${ex||''}`);
+    // car in garage
+    o+=fr(7.6,2.6,1.8,4.4,`rx="${0.35*s}" stroke-dasharray="6 4"`);
+    // dirty kitchen: counter with sink and two burners
+    o+=fr(9.35,7.65,0.6,1.75)+fr(9.45,7.8,0.42,0.55,'rx="4"')+`<circle cx="${X(9.65)}" cy="${Y(8.75)}" r="${0.12*s}" fill="none" stroke="var(--fur)"/><circle cx="${X(9.65)}" cy="${Y(9.15)}" r="${0.12*s}" fill="none" stroke="var(--fur)"/>`;
+    // laundry: washer and laundry tub
+    o+=fr(9.3,9.7,0.65,0.65)+fr(9.3,10.45,0.65,0.6,'rx="4"');
+    // sampayan (clothesline) and septic tank in the rear yard
+    [10.4,10.7,11.0].forEach(y=>o+=`<line x1="${X(3.2)}" y1="${Y(y)}" x2="${X(6.7)}" y2="${Y(y)}" stroke="var(--fur)" stroke-dasharray="2 4"/>`);
+    o+=fr(0.35,10.35,2.2,1.2,'stroke-dasharray="5 3"');
   }
   // walls: [x1,y1,x2,y2,thickness,openings] in house coordinates
   const ext=0.15,int=0.1;
@@ -211,7 +220,10 @@ function draw(){
     [0,0,7,0,ext,[[0.6,2.4,'w'],[3.6,4.9,'w'],[5.5,6.4,'d',6.4,1]]],
     [0,8,7,8,ext,[[0.6,2.4,'w'],[4.2,5.8,'w']]],
     [0,0,0,8,0.2,[]],
-    [7,0,7,8,ext,[[1.0,2.6,'w'],[3.9,5.2,'w'],[6.3,7.1,'d',7.1,1]]],
+    [7,0,7,8,ext,[[4.2,5.0,'d',5.0,1],[6.3,7.1,'d',7.1,1]]],
+    [10,0,10,5.5,0.2,[]],
+    [7,5.5,10,5.5,ext,[[8.4,9.2,'d',9.2,1]]],
+    [7,0,10,0,ext,[[7.15,9.85,'r']]],
     [3,0,3,2.8,int,[]],[3,4.6,3,8,int,[]],
     [0,2.8,3,2.8,int,[[2.1,2.9,'d',2.9,-1]]],
     [0,4.6,3,4.6,int,[[2.1,2.9,'d',2.9,1]]],
@@ -228,7 +240,9 @@ function draw(){
     });
     gs.forEach(g=>{
       const [p,q,k,hinge,dir]=g;
-      if(k==='w'){
+      if(k==='r'){
+        op+=`<line x1="${hx(p)}" y1="${hy(y1)}" x2="${hx(q)}" y2="${hy(y1)}" stroke="var(--wall)" stroke-width="3" stroke-dasharray="8 4"/>`;
+      }else if(k==='w'){
         op+=hor?`<rect x="${hx(p)}" y="${hy(y1+h)}" width="${(q-p)*s}" height="${t*s}" fill="var(--bg)" stroke="var(--wall)" stroke-width="1"/><line x1="${hx(p)}" y1="${hy(y1)}" x2="${hx(q)}" y2="${hy(y1)}" stroke="var(--wall)"/>`
                :`<rect x="${hx(x1-h)}" y="${hy(q)}" width="${t*s}" height="${(q-p)*s}" fill="var(--bg)" stroke="var(--wall)" stroke-width="1"/><line x1="${hx(x1)}" y1="${hy(p)}" x2="${hx(x1)}" y2="${hy(q)}" stroke="var(--wall)"/>`;
       }else{
@@ -255,13 +269,17 @@ function draw(){
   };
   rooms.forEach(r=>{ if(r.lx===undefined)return;
     const name=(s<50&&r.sh)?r.sh:(s<40&&r.n==='Master bedroom'?'Master':r.n);
-    const sub=big&&!r.sh?[`${r.w.toFixed(1)} × ${r.h.toFixed(1)} m`,`${(r.w*r.h).toFixed(1)} m²`]:[];
+    const sub=big&&r.z!=='wet'?[`${r.w.toFixed(1)} × ${r.h.toFixed(1)} m`,`${(r.w*r.h).toFixed(1)} m²`]:[];
     o+=lab(r.lx,r.ly+HY,[name,...sub]);
   });
   yards.forEach(y=>{ if(y.lx===undefined)return;
-    const n=s<44&&y.n==='Laundry & service'?'Laundry':y.n;
+    const n=s<44&&y.sh?y.sh:y.n;
     o+=lab(y.lx,y.ly,[n]);
   });
+  if(s>36){
+    o+=`<text class="halo" x="${X(8.5)}" y="${Y(2)+16}" text-anchor="middle" font-size="13" fill="var(--mute)">Roll-up door</text>`;
+    if(showF)o+=`<text class="halo" x="${X(1.45)}" y="${Y(10.95)+5}" text-anchor="middle" font-size="13" fill="var(--mute)">Septic tank</text><text class="halo" x="${X(4.95)}" y="${Y(11.12)}" text-anchor="middle" font-size="13" fill="var(--mute)">Sampayan</text>`;
+  }
   // dimensions
   if(showD){
     const tick=(x,y)=>`<line x1="${x-4}" y1="${y+4}" x2="${x+4}" y2="${y-4}" stroke="var(--blue)" stroke-width="1.5"/>`;
@@ -271,7 +289,7 @@ function draw(){
     o+=hdim(0,7,top-14,'7.00')+hdim(7,10,top-14,'3.00')+hdim(0,10,top-38,'10.00');
     o+=vdim(0,2,X(0)-16,'2.00')+vdim(2,10,X(0)-16,'8.00')+vdim(10,12,X(0)-16,'2.00')+vdim(0,12,X(0)-42,'12.00');
     const R=X(LOT.w)+26;
-    o+=vdim(0,5.5,R,'5.50')+vdim(5.5,12,R,'6.50');
+    o+=vdim(0,2,R,'2.00')+vdim(2,7.5,R,'5.50')+vdim(7.5,12,R,'4.50');
   }
   svg.innerHTML=o;
 }
